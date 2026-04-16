@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f8f4f0;
+    display: flex; 
+    flex-direction: column;
+}
+
+main {
+
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    flex: 1; 
+}
+
+header {
+    background-color: #0a0225;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+header p {
+    color: #ffffff;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.menu {
+    display: grid;
+    gap: 15px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.cuadros {
+    align-items: center;
+    padding: 20px;
+    background-color: #87c3e3;
+    text-decoration: none;
+    color: #000000;
+    border: 2px solid #0e032e;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.volver a{
+    text-decoration: none;   
+    background-color: #004080;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    padding: 15px 15px;
+    display: inline-block;
+    border-radius: 8px;
+    transition: 0.3s;
+    margin: 10px;
+}
+
+.volver a:hover{
+    background-color: #0073e6;
+    transform: scale(1.05);
+}
+
+
+footer {
+    background-color: #0a0225;
+    text-align: center;
+    padding: 20px;
+    color: #ffffff;
+}
